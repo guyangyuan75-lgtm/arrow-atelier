@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#EFE8D8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="解线集" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="description" content="解线集 · Arrow Atelier — 孔版潮玩版画风高密度折线拓扑解谜与限量版画收藏" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F5F0E4' stroke='%231D2B53' stroke-width='4'/%3E%3Cpath d='M16 46V26a6 6 0 0 1 6-6h22' fill='none' stroke='%231D2B53' stroke-width='7' stroke-linecap='round'/%3E%3Cpolygon points='52,20 38,11 38,29' fill='%23FF5A36'/%3E%3C/svg%3E" />
+  <title>解线集 · Arrow Atelier</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      overscroll-behavior: none;
+      background: #1B1E26;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: none;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+    }
+    @media (max-width: 540px) {
+      html, body {
+        background: #EFE8D8;
+      }
+      #game-canvas {
+        box-shadow: none !important;
+        border-radius: 0 !important;
+      }
+    }
+    #game-canvas {
+      display: block;
+      box-shadow: 0 22px 64px rgba(0, 0, 0, 0.55);
+      border-radius: 12px;
+      touch-action: none;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+  <script src="./app.js"></script>
+</body>
+</html>
