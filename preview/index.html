@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#EFE8D8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="解线集" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="description" content="解线集 — 孔版潮玩风高密度折线拓扑解谜与原创反差表情包图鉴收藏" />
+  <link rel="icon" href="./assets/icon_192.png" type="image/png" />
+  <link rel="apple-touch-icon" href="./assets/icon_192.png" />
+  <title>解线集</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      overscroll-behavior: none;
+      background: #1B1E26;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: none;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Helvetica Neue", sans-serif;
+    }
+    @media (max-width: 540px) {
+      html, body {
+        background: #EFE8D8;
+      }
+      #game-canvas {
+        box-shadow: none !important;
+        border-radius: 0 !important;
+      }
+    }
+    #game-canvas {
+      display: block;
+      box-shadow: 0 22px 64px rgba(0, 0, 0, 0.55);
+      border-radius: 12px;
+      touch-action: none;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game-canvas"></canvas>
+  <script src="./app.js"></script>
+</body>
+</html>
